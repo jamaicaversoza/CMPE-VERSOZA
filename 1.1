@@ -1,1 +1,1170 @@
+# 01. PRINTING
 
+print("Hello World")
+print("Electronics Engineering")
+print("Python Programming")
+
+# 02. VARIABLES
+name = "Jamaica"
+age = 18
+course = "BS Electronics Engineering"
+voltage = 12.5
+is_student = True
+
+print(name, age, course, voltage, is_student)
+
+# 03. DATA TYPES
+integer = 100
+decimal = 10.5
+text = "Python"
+boolean = True
+complex_number = 5 + 3j
+
+print(type(integer))
+print(type(decimal))
+print(type(text))
+print(type(boolean))
+print(type(complex_number))
+
+# 04. INPUT
+name = input("Enter name: ")
+age = int(input("Enter age: "))
+grade = float(input("Enter grade: "))
+
+print(name, age, grade)
+
+
+# 05. TYPE CONVERSION
+number = "100"
+
+print(int(number))
+print(float(number))
+print(str(100))
+print(bool(1))
+
+
+# 06. ARITHMETIC OPERATORS
+a = 20
+b = 5
+
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
+print(a // b)
+print(a % b)
+print(a ** b)
+
+
+# 07. COMPARISON OPERATORS
+a = 10
+b = 20
+
+print(a == b)
+print(a != b)
+print(a > b)
+print(a < b)
+print(a >= b)
+print(a <= b)
+
+
+# 08. LOGICAL OPERATORS
+x = True
+y = False
+
+print(x and y)
+print(x or y)
+print(not x)
+
+
+# 09. ASSIGNMENT OPERATORS
+x = 10
+
+x += 5
+print(x)
+
+x -= 2
+print(x)
+
+x *= 2
+print(x)
+
+x /= 2
+print(x)
+
+x //= 2
+print(x)
+
+x %= 3
+print(x)
+
+
+# 10. MEMBERSHIP OPERATORS
+numbers = [10, 20, 30, 40]
+
+print(10 in numbers)
+print(50 not in numbers)
+
+
+# 11. IDENTITY OPERATORS
+a = [1, 2, 3]
+b = a
+c = [1, 2, 3]
+
+print(a is b)
+print(a is c)
+print(a == c)
+print(a is not c)
+
+
+# 12. IF STATEMENT
+temperature = 35
+
+if temperature > 30:
+    print("High temperature")
+
+
+# 13. IF ELSE
+number = 10
+
+if number % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+
+# 14. IF ELIF ELSE
+grade = 85
+
+if grade >= 90:
+    print("Excellent")
+elif grade >= 80:
+    print("Very Good")
+elif grade >= 75:
+    print("Passed")
+else:
+    print("Failed")
+
+
+# 15. NESTED IF
+voltage = 12
+
+if voltage > 0:
+    if voltage >= 5:
+        print("Sufficient voltage")
+    else:
+        print("Insufficient voltage")
+
+
+# 16. MATCH CASE
+choice = 2
+
+match choice:
+    case 1:
+        print("Addition")
+    case 2:
+        print("Subtraction")
+    case 3:
+        print("Multiplication")
+    case _:
+        print("Invalid")
+
+
+# 17. FOR LOOP
+for i in range(1, 11):
+    print(i)
+
+
+# 18. WHILE LOOP
+i = 1
+
+while i <= 10:
+    print(i)
+    i += 1
+
+
+# 19. BREAK
+for i in range(1, 10):
+    if i == 5:
+        break
+    print(i)
+
+
+# 20. CONTINUE
+for i in range(1, 10):
+    if i == 5:
+        continue
+    print(i)
+
+
+# 21. PASS
+for i in range(5):
+    pass
+
+
+# 22. NESTED LOOPS
+for i in range(1, 4):
+    for j in range(1, 4):
+        print(i, j)
+
+
+# 23. MULTIPLICATION TABLE
+for i in range(1, 11):
+    for j in range(1, 11):
+        print(i * j, end="\t")
+    print()
+
+
+# 24. STRING OPERATIONS
+text = "Electronics Engineering"
+
+print(text.upper())
+print(text.lower())
+print(text.title())
+print(text.capitalize())
+print(text.strip())
+print(text.replace("Electronics", "Computer"))
+print(text.split())
+print(text.find("Engineering"))
+print(text.count("e"))
+print(len(text))
+print(text.startswith("Electronics"))
+print(text.endswith("Engineering"))
+
+
+# 25. STRING SLICING
+word = "PROGRAMMING"
+
+print(word[0])
+print(word[1:5])
+print(word[:5])
+print(word[5:])
+print(word[-1])
+print(word[::-1])
+
+
+# 26. STRING FORMATTING
+name = "Jamaica"
+age = 18
+grade = 95.50
+
+print(f"Name: {name}")
+print(f"Age: {age}")
+print(f"Grade: {grade:.2f}")
+
+
+# 27. LISTS
+numbers = [10, 20, 30, 40, 50]
+
+print(numbers[0])
+print(numbers[-1])
+print(numbers[1:4])
+
+numbers.append(60)
+numbers.insert(1, 15)
+numbers.extend([70, 80])
+numbers.remove(30)
+numbers.pop()
+numbers.sort()
+numbers.reverse()
+
+print(numbers)
+print(len(numbers))
+print(max(numbers))
+print(min(numbers))
+print(sum(numbers))
+
+
+# 28. LIST COMPREHENSION
+squares = [x ** 2 for x in range(1, 11)]
+print(squares)
+
+even = [x for x in range(1, 21) if x % 2 == 0]
+print(even)
+
+odd = [x for x in range(1, 21) if x % 2 != 0]
+print(odd)
+
+
+# 29. TUPLES
+numbers = (10, 20, 30, 40, 50)
+
+print(numbers[0])
+print(numbers[-1])
+print(numbers[1:4])
+print(len(numbers))
+print(numbers.count(20))
+print(numbers.index(30))
+
+x, y, z = (10, 20, 30)
+print(x, y, z)
+
+
+# 30. SETS
+
+set_a = {1, 2, 3, 4}
+set_b = {3, 4, 5, 6}
+
+print(set_a.union(set_b))
+print(set_a.intersection(set_b))
+print(set_a.difference(set_b))
+print(set_a.symmetric_difference(set_b))
+
+set_a.add(10)
+set_a.update([20, 30])
+set_a.discard(2)
+
+print(set_a)
+
+
+# 31. DICTIONARIES
+student = {
+    "name": "Jamaica",
+    "course": "BS ECE",
+    "year": 1,
+    "grade": 95
+}
+
+print(student["name"])
+print(student.get("course"))
+
+student["age"] = 18
+student["grade"] = 98
+
+student.pop("age")
+
+print(student.keys())
+print(student.values())
+print(student.items())
+
+for key, value in student.items():
+    print(key, value)
+
+
+# 32. NESTED DICTIONARIES
+students = {
+    "student1": {
+        "name": "Anna",
+        "grade": 90
+    },
+    "student2": {
+        "name": "John",
+        "grade": 95
+    }
+}
+
+print(students["student1"]["name"])
+print(students["student2"]["grade"])
+
+
+# 33. FUNCTIONS
+def greet():
+    print("Hello World")
+
+greet()
+
+
+# 34. FUNCTIONS WITH PARAMETERS
+def greet_student(name):
+    print("Hello", name)
+
+greet_student("Jamaica")
+
+
+# 35. FUNCTIONS WITH RETURN
+def addition(a, b):
+    return a + b
+
+result = addition(10, 20)
+print(result)
+
+
+# 36. DEFAULT PARAMETERS
+def introduce(name, course="BS ECE"):
+    print(name, course)
+
+introduce("Jamaica")
+introduce("Anna", "BS Computer Engineering")
+
+
+# 37. KEYWORD ARGUMENTS
+def student_info(name, age, course):
+    print(name, age, course)
+
+student_info(
+    course="BS ECE",
+    name="Jamaica",
+    age=18
+)
+
+
+# 38. ARBITRARY ARGUMENTS
+def total(*numbers):
+    return sum(numbers)
+
+print(total(10, 20, 30, 40))
+
+
+# 39. KEYWORD ARBITRARY ARGUMENTS
+def information(**data):
+    for key, value in data.items():
+        print(key, value)
+
+information(
+    name="Jamaica",
+    course="BS ECE",
+    year=1
+)
+
+
+# 40. LAMBDA FUNCTIONS
+square = lambda x: x ** 2
+print(square(5))
+
+addition = lambda a, b: a + b
+print(addition(10, 20))
+
+multiply = lambda a, b: a * b
+print(multiply(5, 4))
+
+
+# 41. MAP
+numbers = [1, 2, 3, 4, 5]
+
+squares = list(map(lambda x: x ** 2, numbers))
+print(squares)
+
+
+# 42. FILTER
+numbers = [1, 2, 3, 4, 5, 6]
+
+even = list(filter(lambda x: x % 2 == 0, numbers))
+print(even)
+
+
+# 43. RECURSION
+def factorial(n):
+    if n <= 1:
+        return 1
+    return n * factorial(n - 1)
+
+print(factorial(5))
+
+
+# 44. FIBONACCI SEQUENCE
+def fibonacci(n):
+    if n <= 1:
+        return n
+    return fibonacci(n - 1) + fibonacci(n - 2)
+
+for i in range(10):
+    print(fibonacci(i))
+
+
+# 45. MODULES
+import math
+import random
+import statistics
+import datetime
+import os
+import sys
+
+print(math.pi)
+print(math.sqrt(25))
+print(math.factorial(5))
+print(math.pow(2, 3))
+print(math.sin(math.radians(30)))
+
+print(random.randint(1, 100))
+print(random.choice([10, 20, 30]))
+
+numbers = [10, 20, 30, 40, 50]
+
+print(statistics.mean(numbers))
+print(statistics.median(numbers))
+print(statistics.stdev(numbers))
+
+print(datetime.datetime.now())
+print(os.getcwd())
+print(sys.version)
+
+
+# 46. EXCEPTION HANDLING
+try:
+    a = int(input("Enter first number: "))
+    b = int(input("Enter second number: "))
+    print(a / b)
+
+except ValueError:
+    print("Invalid input")
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+except Exception as error:
+    print(error)
+
+else:
+    print("Successful")
+
+finally:
+    print("Program finished")
+
+
+# 47. FILE HANDLING
+with open("notes.txt", "w") as file:
+    file.write("Electronics Engineering\n")
+    file.write("Computer Programming\n")
+
+with open("notes.txt", "r") as file:
+    print(file.read())
+
+with open("notes.txt", "a") as file:
+    file.write("Python Programming\n")
+
+
+# 48. FILE READING METHODS
+with open("notes.txt", "r") as file:
+    print(file.read())
+
+with open("notes.txt", "r") as file:
+    print(file.readline())
+
+with open("notes.txt", "r") as file:
+    print(file.readlines())
+
+
+# 49. CLASSES AND OBJECTS
+class Student:
+
+    def __init__(self, name, course):
+        self.name = name
+        self.course = course
+
+    def display(self):
+        print(self.name)
+        print(self.course)
+
+
+student1 = Student("Jamaica", "BS ECE")
+student1.display()
+
+
+# 50. INHERITANCE
+class Component:
+
+    def __init__(self, name):
+        self.name = name
+
+    def display(self):
+        print(self.name)
+
+
+class Resistor(Component):
+
+    def __init__(self, resistance):
+        super().__init__("Resistor")
+        self.resistance = resistance
+
+    def show(self):
+        print(self.name, self.resistance)
+
+
+r1 = Resistor(1000)
+r1.display()
+r1.show()
+
+
+# 51. ENCAPSULATION
+class Circuit:
+
+    def __init__(self, voltage):
+        self.__voltage = voltage
+
+    def get_voltage(self):
+        return self.__voltage
+
+    def set_voltage(self, voltage):
+        if voltage >= 0:
+            self.__voltage = voltage
+
+
+circuit = Circuit(12)
+print(circuit.get_voltage())
+
+circuit.set_voltage(24)
+print(circuit.get_voltage())
+
+
+# 52. POLYMORPHISM
+class Resistor:
+
+    def calculate(self):
+        return "Resistance"
+
+
+class Capacitor:
+
+    def calculate(self):
+        return "Capacitance"
+
+
+class Inductor:
+
+    def calculate(self):
+        return "Inductance"
+
+
+components = [Resistor(), Capacitor(), Inductor()]
+
+for component in components:
+    print(component.calculate())
+
+
+# 53. ITERATORS
+numbers = [10, 20, 30]
+
+iterator = iter(numbers)
+
+print(next(iterator))
+print(next(iterator))
+print(next(iterator))
+
+
+# 54. GENERATORS
+def generate_numbers():
+    for i in range(1, 6):
+        yield i
+
+for number in generate_numbers():
+    print(number)
+
+
+# 55. LINEAR SEARCH
+def linear_search(array, target):
+    for i in range(len(array)):
+        if array[i] == target:
+            return i
+    return -1
+
+numbers = [10, 20, 30, 40, 50]
+
+print(linear_search(numbers, 30))
+
+
+# 56. BINARY SEARCH
+def binary_search(array, target):
+    left = 0
+    right = len(array) - 1
+
+    while left <= right:
+        middle = (left + right) // 2
+
+        if array[middle] == target:
+            return middle
+
+        elif array[middle] < target:
+            left = middle + 1
+
+        else:
+            right = middle - 1
+
+    return -1
+
+numbers = [10, 20, 30, 40, 50]
+
+print(binary_search(numbers, 40))
+
+
+# 57. BUBBLE SORT
+def bubble_sort(numbers):
+    numbers = numbers.copy()
+
+    for i in range(len(numbers)):
+        for j in range(len(numbers) - i - 1):
+            if numbers[j] > numbers[j + 1]:
+                numbers[j], numbers[j + 1] = (
+                    numbers[j + 1],
+                    numbers[j]
+                )
+
+    return numbers
+
+print(bubble_sort([5, 3, 8, 1, 2]))
+
+
+# 58. SELECTION SORT
+def selection_sort(numbers):
+    numbers = numbers.copy()
+
+    for i in range(len(numbers)):
+        minimum = i
+
+        for j in range(i + 1, len(numbers)):
+            if numbers[j] < numbers[minimum]:
+                minimum = j
+
+        numbers[i], numbers[minimum] = (
+            numbers[minimum],
+            numbers[i]
+        )
+
+    return numbers
+
+print(selection_sort([5, 3, 8, 1, 2]))
+
+
+# 59. MATHEMATICAL OPERATIONS
+print(abs(-10))
+print(round(10.567, 2))
+print(pow(2, 3))
+print(max(10, 20, 30))
+print(min(10, 20, 30))
+print(sum([10, 20, 30]))
+
+
+# 60. NUMBER SYSTEM CONVERSION
+decimal = 25
+
+print(bin(decimal))
+print(oct(decimal))
+print(hex(decimal))
+
+print(int("11001", 2))
+print(int("31", 8))
+print(int("19", 16))
+
+
+# 61. MATRIX OPERATIONS
+A = [
+    [1, 2],
+    [3, 4]
+]
+
+B = [
+    [5, 6],
+    [7, 8]
+]
+
+addition = [
+    [A[i][j] + B[i][j] for j in range(2)]
+    for i in range(2)
+]
+
+print(addition)
+
+
+# 62. MATRIX TRANSPOSE
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6]
+]
+
+transpose = [
+    [matrix[i][j] for i in range(len(matrix))]
+    for j in range(len(matrix[0]))
+]
+
+print(transpose)
+
+
+# 63. MATRIX MULTIPLICATION
+A = [
+    [1, 2],
+    [3, 4]
+]
+
+B = [
+    [5, 6],
+    [7, 8]
+]
+
+result = [
+    [
+        sum(A[i][k] * B[k][j] for k in range(2))
+        for j in range(2)
+    ]
+    for i in range(2)
+]
+
+print(result)
+
+
+# 64. STATISTICS
+numbers = [10, 20, 30, 40, 50]
+
+print(sum(numbers))
+print(statistics.mean(numbers))
+print(statistics.median(numbers))
+print(statistics.variance(numbers))
+print(statistics.stdev(numbers))
+
+
+# 65. OHM'S LAW
+voltage = 12
+resistance = 1000
+
+current = voltage / resistance
+
+print("Current:", current, "A")
+
+
+# 66. CALCULATE VOLTAGE
+current = 0.02
+resistance = 500
+
+voltage = current * resistance
+
+print("Voltage:", voltage, "V")
+
+
+# 67. CALCULATE RESISTANCE
+voltage = 12
+current = 0.02
+
+resistance = voltage / current
+
+print("Resistance:", resistance, "Ohms")
+
+
+# 68. ELECTRICAL POWER
+voltage = 12
+current = 2
+
+power = voltage * current
+
+print("Power:", power, "W")
+
+
+# 69. POWER USING CURRENT AND RESISTANCE
+current = 2
+resistance = 10
+
+power = current ** 2 * resistance
+
+print("Power:", power, "W")
+
+
+# 70. POWER USING VOLTAGE AND RESISTANCE
+voltage = 12
+resistance = 6
+
+power = voltage ** 2 / resistance
+
+print("Power:", power, "W")
+
+
+# 71. SERIES RESISTANCE
+resistors = [100, 200, 300, 400]
+
+total_resistance = sum(resistors)
+
+print("Total Resistance:", total_resistance, "Ohms")
+
+
+# 72. PARALLEL RESISTANCE
+resistors = [100, 200, 300]
+
+total_resistance = 1 / sum(
+    1 / resistance for resistance in resistors
+)
+
+print("Total Resistance:", total_resistance, "Ohms")
+
+
+# 73. VOLTAGE DIVIDER
+vin = 12
+r1 = 1000
+r2 = 2000
+
+vout = vin * r2 / (r1 + r2)
+
+print("Output Voltage:", vout, "V")
+
+
+# 74. CURRENT DIVIDER
+total_current = 0.02
+r1 = 100
+r2 = 200
+
+i1 = total_current * r2 / (r1 + r2)
+i2 = total_current * r1 / (r1 + r2)
+
+print("I1:", i1, "A")
+print("I2:", i2, "A")
+
+
+# 75. KIRCHHOFF'S CURRENT LAW
+entering_current = 5
+leaving_current = 2
+
+unknown_current = entering_current - leaving_current
+
+print("Unknown Current:", unknown_current, "A")
+
+
+# 76. KIRCHHOFF'S VOLTAGE LAW
+source_voltage = 12
+v1 = 3
+v2 = 4
+
+v3 = source_voltage - v1 - v2
+
+print("Unknown Voltage:", v3, "V")
+
+
+# 77. CAPACITANCE
+charge = 0.000024
+voltage = 12
+
+capacitance = charge / voltage
+
+print("Capacitance:", capacitance, "F")
+
+
+# 78. CHARGE
+capacitance = 0.00001
+voltage = 12
+
+charge = capacitance * voltage
+
+print("Charge:", charge, "C")
+
+
+# 79. CAPACITORS IN SERIES
+capacitors = [10e-6, 20e-6, 30e-6]
+
+total_capacitance = 1 / sum(
+    1 / c for c in capacitors
+)
+
+print(total_capacitance, "F")
+
+
+# 80. CAPACITORS IN PARALLEL
+capacitors = [10e-6, 20e-6, 30e-6]
+
+total_capacitance = sum(capacitors)
+
+print(total_capacitance, "F")
+
+
+# 81. INDUCTIVE REACTANCE
+frequency = 60
+inductance = 0.1
+
+xl = 2 * math.pi * frequency * inductance
+
+print("Inductive Reactance:", xl, "Ohms")
+
+
+# 82. CAPACITIVE REACTANCE
+frequency = 60
+capacitance = 100e-6
+
+xc = 1 / (2 * math.pi * frequency * capacitance)
+
+print("Capacitive Reactance:", xc, "Ohms")
+
+
+# 83. FREQUENCY
+period = 0.02
+
+
+frequency = 1 / period
+
+print("Frequency:", frequency, "Hz")
+
+
+# 84. PERIOD
+frequency = 50
+
+period = 1 / frequency
+
+print("Period:", period, "seconds")
+
+
+# 85. SERIES RLC IMPEDANCE
+resistance = 100
+xl = 200
+xc = 50
+
+impedance = math.sqrt(
+    resistance ** 2 + (xl - xc) ** 2
+)
+
+print("Impedance:", impedance, "Ohms")
+
+
+# 86. PHASE ANGLE
+resistance = 100
+xl = 200
+xc = 50
+
+phase_angle = math.degrees(
+    math.atan((xl - xc) / resistance)
+)
+
+print("Phase Angle:", phase_angle, "Degrees")
+
+
+# 87. VOLTAGE CONVERSION
+volts = 12
+
+print(volts * 1000, "mV")
+print(volts / 1000, "kV")
+
+
+# 88. CURRENT CONVERSION
+amperes = 2
+
+print(amperes * 1000, "mA")
+print(amperes * 1_000_000, "uA")
+
+
+# 89. RESISTANCE CONVERSION
+ohms = 10000
+
+print(ohms / 1000, "kOhms")
+print(ohms / 1_000_000, "MOhms")
+
+
+# 90. BINARY LOGIC OPERATIONS
+a = 10
+b = 5
+
+print(a & b)
+print(a | b)
+print(a ^ b)
+print(~a)
+print(a << 1)
+print(a >> 1)
+
+
+# 91. SIMPLE CALCULATOR
+def calculator():
+
+    a = float(input("First number: "))
+    operator = input("Operator (+,-,*,/): ")
+    b = float(input("Second number: "))
+
+    if operator == "+":
+        print(a + b)
+
+    elif operator == "-":
+        print(a - b)
+
+    elif operator == "*":
+        print(a * b)
+
+    elif operator == "/":
+        if b != 0:
+            print(a / b)
+        else:
+            print("Cannot divide by zero")
+
+    else:
+        print("Invalid operator")
+
+
+calculator()
+
+
+# 92. CSV FILE HANDLING
+import csv
+
+data = [
+    ["Component", "Value"],
+    ["Resistor", 1000],
+    ["Capacitor", 0.00001],
+    ["Inductor", 0.1]
+]
+
+with open("components.csv", "w", newline="") as file:
+    writer = csv.writer(file)
+    writer.writerows(data)
+
+with open("components.csv", "r") as file:
+    reader = csv.reader(file)
+
+    for row in reader:
+        print(row)
+
+
+# 93. JSON FILE HANDLING
+import json
+
+student = {
+    "name": "Jamaica",
+    "course": "BS ECE",
+    "year": 1
+}
+
+with open("student.json", "w") as file:
+    json.dump(student, file, indent=4)
+
+with open("student.json", "r") as file:
+    data = json.load(file)
+
+print(data)
+
+
+# 94. RANDOM NUMBER GENERATION
+print(random.randint(1, 100))
+print(random.random())
+print(random.uniform(1, 10))
+
+
+# 95. DATE AND TIME
+now = datetime.datetime.now()
+
+print(now)
+print(now.date())
+print(now.time())
+print(now.year)
+print(now.month)
+print(now.day)
+
+
+# 96. LIST SORTING
+numbers = [5, 2, 8, 1, 9]
+
+print(sorted(numbers))
+print(sorted(numbers, reverse=True))
+
+numbers.sort()
+print(numbers)
+
+
+# 97. ENUMERATE
+components = ["Resistor", "Capacitor", "Inductor"]
+
+for index, component in enumerate(components):
+    print(index, component)
+
+
+# 98. ZIP
+
+names = ["Anna", "John", "Mark"]
+grades = [90, 85, 95]
+
+for name, grade in zip(names, grades):
+    print(name, grade)
+
+
+# 99. ANY AND ALL
+
+numbers = [2, 4, 6, 8]
+
+print(all(number % 2 == 0 for number in numbers))
+print(any(number > 5 for number in numbers))
+
+
+# 100. ASSERT
+def addition(a, b):
+    return a + bM
+
+assert addition(2, 3) == 5
+assert addition(10, 5) == 15
+
+print("All tests passed.")
